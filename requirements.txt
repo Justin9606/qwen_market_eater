@@ -1,0 +1,46 @@
+# MARKET PREDATOR SYSTEM - DEPENDENCIES
+# NO FAKE DATA, NO OUTDATED PACKAGES
+# REAL-TIME MARKET INTEGRATION ONLY
+
+# Core trading infrastructure
+MetaTrader5==5.0.48; platform_system == "Windows"
+pandas==2.2.2
+numpy==1.26.4
+# scipy==1.13.1
+
+# Data acquisition
+requests==2.32.3
+beautifulsoup4==4.12.3
+selenium==4.24.0
+undetected-chromedriver==3.5.5
+yfinance==0.2.38
+aiohttp==3.9.5
+
+# Machine learning & adaptive systems (optional, disabled for macOS sim)
+# scikit-learn and friends are optional; code falls back when unavailable
+# scikit-learn==1.5.2
+# xgboost==2.1.1
+# torch==2.4.0
+# tensorflow==2.16.1
+# ta-lib==0.6.0; platform_system == "Linux"
+
+# Simulation & testing (optional)
+# backtrader==1.9.78.104
+pytest==8.3.3
+pytest-asyncio==0.23.7
+
+# Utilities
+python-dotenv==1.0.1
+python-telegram-bot==20.7
+tqdm==4.66.5
+# pyarrow==17.0.0
+# fastparquet==2024.2.0
+
+# Visualization (for analysis only - NOT used in live trading)
+# matplotlib==3.9.0
+# seaborn==0.13.2
+# plotly==5.23.0
+
+# System monitoring
+psutil==6.0.0
+# memory-profiler==1.0.3
